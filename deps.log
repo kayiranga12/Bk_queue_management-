@@ -1,0 +1,1000 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.finalYearProject:queueManagement >----------------
+[INFO] Building queueManagement 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- dependency:3.2.0:tree (default-cli) @ queueManagement ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-impl/3.0.0/maven-reporting-impl-3.0.0.pom
+Progress (1): 776 B
+Progress (1): 1.7 kB
+Progress (1): 4.6 kB
+Progress (1): 6.9 kB
+Progress (1): 7.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-impl/3.0.0/maven-reporting-impl-3.0.0.pom (7.6 kB at 11 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.2.0/maven-shared-utils-3.2.0.pom
+Progress (1): 793 B
+Progress (1): 1.9 kB
+Progress (1): 3.9 kB
+Progress (1): 4.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.2.0/maven-shared-utils-3.2.0.pom (4.9 kB at 32 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.7/doxia-sink-api-1.7.pom
+Progress (1): 833 B
+Progress (1): 1.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.7/doxia-sink-api-1.7.pom (1.5 kB at 12 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia/1.7/doxia-1.7.pom
+Progress (1): 756 B
+Progress (1): 1.7 kB
+Progress (1): 3.4 kB
+Progress (1): 8.4 kB
+Progress (1): 11 kB 
+Progress (1): 13 kB
+Progress (1): 15 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia/1.7/doxia-1.7.pom (15 kB at 130 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.7/doxia-logging-api-1.7.pom
+Progress (1): 830 B
+Progress (1): 1.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.7/doxia-logging-api-1.7.pom (1.5 kB at 11 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-decoration-model/1.7.4/doxia-decoration-model-1.7.4.pom
+Progress (1): 791 B
+Progress (1): 2.0 kB
+Progress (1): 3.4 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-decoration-model/1.7.4/doxia-decoration-model-1.7.4.pom (3.4 kB at 22 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sitetools/1.7.4/doxia-sitetools-1.7.4.pom
+Progress (1): 743 B
+Progress (1): 1.7 kB
+Progress (1): 5.4 kB
+Progress (1): 8.5 kB
+Progress (1): 11 kB 
+Progress (1): 14 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sitetools/1.7.4/doxia-sitetools-1.7.4.pom (14 kB at 106 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/1.7/doxia-core-1.7.pom
+Progress (1): 801 B
+Progress (1): 2.5 kB
+Progress (1): 4.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/1.7/doxia-core-1.7.pom (4.1 kB at 29 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.0.2/httpclient-4.0.2.pom
+Progress (1): 858 B
+Progress (1): 1.9 kB
+Progress (1): 5.2 kB
+Progress (1): 7.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.0.2/httpclient-4.0.2.pom (7.5 kB at 53 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-client/4.0.2/httpcomponents-client-4.0.2.pom
+Progress (1): 854 B
+Progress (1): 1.9 kB
+Progress (1): 3.8 kB
+Progress (1): 7.1 kB
+Progress (1): 8.6 kB
+Progress (1): 9.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-client/4.0.2/httpcomponents-client-4.0.2.pom (9.0 kB at 75 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/project/4.1/project-4.1.pom
+Progress (1): 885 B
+Progress (1): 1.8 kB
+Progress (1): 3.2 kB
+Progress (1): 6.1 kB
+Progress (1): 8.8 kB
+Progress (1): 12 kB 
+Progress (1): 15 kB
+Progress (1): 16 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/project/4.1/project-4.1.pom (16 kB at 121 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.0.1/httpcore-4.0.1.pom
+Progress (1): 892 B
+Progress (1): 1.9 kB
+Progress (1): 3.9 kB
+Progress (1): 4.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.0.1/httpcore-4.0.1.pom (4.9 kB at 36 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.0.1/httpcomponents-core-4.0.1.pom
+Progress (1): 822 B
+Progress (1): 2.2 kB
+Progress (1): 4.4 kB
+Progress (1): 7.5 kB
+Progress (1): 9.4 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.0.1/httpcomponents-core-4.0.1.pom (9.4 kB at 74 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/project/4.0/project-4.0.pom
+Progress (1): 822 B
+Progress (1): 2.1 kB
+Progress (1): 5.4 kB
+Progress (1): 8.3 kB
+Progress (1): 11 kB 
+Progress (1): 13 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/project/4.0/project-4.0.pom (13 kB at 76 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.1.1/commons-logging-1.1.1.pom
+Progress (1): 789 B
+Progress (1): 2.0 kB
+Progress (1): 5.0 kB
+Progress (1): 6.8 kB
+Progress (1): 10 kB 
+Progress (1): 13 kB
+Progress (1): 16 kB
+Progress (1): 18 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.1.1/commons-logging-1.1.1.pom (18 kB at 133 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/5/commons-parent-5.pom
+Progress (1): 787 B
+Progress (1): 2.1 kB
+Progress (1): 4.7 kB
+Progress (1): 8.4 kB
+Progress (1): 12 kB 
+Progress (1): 16 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/5/commons-parent-5.pom (16 kB at 136 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.3/commons-codec-1.3.pom
+Progress (1): 971 B
+Progress (1): 3.1 kB
+Progress (1): 5.2 kB
+Progress (1): 6.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.3/commons-codec-1.3.pom (6.1 kB at 58 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/xmlunit/xmlunit/1.5/xmlunit-1.5.pom
+Progress (1): 908 B
+Progress (1): 1.8 kB
+Progress (1): 3.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/xmlunit/xmlunit/1.5/xmlunit-1.5.pom (3.0 kB at 26 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/1.7.4/doxia-site-renderer-1.7.4.pom
+Progress (1): 774 B
+Progress (1): 3.3 kB
+Progress (1): 6.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/1.7.4/doxia-site-renderer-1.7.4.pom (6.7 kB at 57 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-skin-model/1.7.4/doxia-skin-model-1.7.4.pom
+Progress (1): 791 B
+Progress (1): 2.3 kB
+Progress (1): 3.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-skin-model/1.7.4/doxia-skin-model-1.7.4.pom (3.0 kB at 23 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml/1.7/doxia-module-xhtml-1.7.pom
+Progress (1): 829 B
+Progress (1): 1.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml/1.7/doxia-module-xhtml-1.7.pom (1.6 kB at 13 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-modules/1.7/doxia-modules-1.7.pom
+Progress (1): 816 B
+Progress (1): 2.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-modules/1.7/doxia-modules-1.7.pom (2.6 kB at 24 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-i18n/1.0-beta-7/plexus-i18n-1.0-beta-7.pom
+Progress (1): 1.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-i18n/1.0-beta-7/plexus-i18n-1.0-beta-7.pom (1.1 kB at 7.7 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/javax/servlet/servlet-api/2.3/servlet-api-2.3.pom
+Progress (1): 156 B
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/javax/servlet/servlet-api/2.3/servlet-api-2.3.pom (156 B at 1.2 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-validator/commons-validator/1.3.1/commons-validator-1.3.1.pom
+Progress (1): 1.2 kB
+Progress (1): 3.6 kB
+Progress (1): 5.8 kB
+Progress (1): 8.9 kB
+Progress (1): 9.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-validator/commons-validator/1.3.1/commons-validator-1.3.1.pom (9.0 kB at 73 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/sslext/sslext/1.2-0/sslext-1.2-0.pom
+Progress (1): 653 B
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/sslext/sslext/1.2-0/sslext-1.2-0.pom (653 B at 5.0 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/struts/struts-core/1.3.8/struts-core-1.3.8.pom
+Progress (1): 2.0 kB
+Progress (1): 4.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/struts/struts-core/1.3.8/struts-core-1.3.8.pom (4.3 kB at 29 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/struts/struts-parent/1.3.8/struts-parent-1.3.8.pom
+Progress (1): 858 B
+Progress (1): 2.9 kB
+Progress (1): 6.1 kB
+Progress (1): 9.6 kB
+Progress (1): 9.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/struts/struts-parent/1.3.8/struts-parent-1.3.8.pom (9.8 kB at 68 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/struts/struts-master/4/struts-master-4.pom
+Progress (1): 814 B
+Progress (1): 2.2 kB
+Progress (1): 6.7 kB
+Progress (1): 11 kB 
+Progress (1): 12 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/struts/struts-master/4/struts-master-4.pom (12 kB at 74 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/2/apache-2.pom
+Progress (1): 813 B
+Progress (1): 2.3 kB
+Progress (1): 3.4 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/2/apache-2.pom (3.4 kB at 29 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/antlr/antlr/2.7.2/antlr-2.7.2.pom
+Progress (1): 145 B
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/antlr/antlr/2.7.2/antlr-2.7.2.pom (145 B at 1.1 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/struts/struts-taglib/1.3.8/struts-taglib-1.3.8.pom
+Progress (1): 2.0 kB
+Progress (1): 3.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/struts/struts-taglib/1.3.8/struts-taglib-1.3.8.pom (3.1 kB at 20 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/struts/struts-tiles/1.3.8/struts-tiles-1.3.8.pom
+Progress (1): 1.9 kB
+Progress (1): 2.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/struts/struts-tiles/1.3.8/struts-tiles-1.3.8.pom (2.9 kB at 15 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.9.1/doxia-sink-api-1.9.1.pom
+Progress (1): 833 B
+Progress (1): 1.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.9.1/doxia-sink-api-1.9.1.pom (1.5 kB at 10 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia/1.9.1/doxia-1.9.1.pom
+Progress (1): 809 B
+Progress (1): 2.3 kB
+Progress (1): 3.5 kB
+Progress (1): 8.7 kB
+Progress (1): 12 kB 
+Progress (1): 16 kB
+Progress (1): 18 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia/1.9.1/doxia-1.9.1.pom (18 kB at 145 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.9.1/doxia-logging-api-1.9.1.pom
+Progress (1): 832 B
+Progress (1): 1.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.9.1/doxia-logging-api-1.9.1.pom (1.5 kB at 12 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.7.1/plexus-container-default-1.7.1.pom
+Progress (1): 1.7 kB
+Progress (1): 2.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.7.1/plexus-container-default-1.7.1.pom (2.8 kB at 26 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0.20/plexus-utils-3.0.20.pom
+Progress (1): 814 B
+Progress (1): 2.3 kB
+Progress (1): 3.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/3.0.20/plexus-utils-3.0.20.pom (3.8 kB at 28 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/1.9.1/doxia-core-1.9.1.pom
+Progress (1): 802 B
+Progress (1): 3.1 kB
+Progress (1): 4.2 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/1.9.1/doxia-core-1.9.1.pom (4.2 kB at 31 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.5/commons-lang3-3.5.pom
+Progress (1): 760 B
+Progress (1): 2.1 kB
+Progress (1): 5.5 kB
+Progress (1): 9.1 kB
+Progress (1): 13 kB 
+Progress (1): 15 kB
+Progress (1): 16 kB
+Progress (1): 19 kB
+Progress (1): 22 kB
+Progress (1): 23 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.5/commons-lang3-3.5.pom (23 kB at 62 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/41/commons-parent-41.pom
+Progress (1): 719 B
+Progress (1): 1.9 kB
+Progress (1): 3.2 kB
+Progress (1): 4.5 kB
+Progress (1): 6.0 kB
+Progress (1): 9.4 kB
+Progress (1): 12 kB 
+Progress (1): 15 kB
+Progress (1): 18 kB
+Progress (1): 21 kB
+Progress (1): 23 kB
+Progress (1): 26 kB
+Progress (1): 29 kB
+Progress (1): 32 kB
+Progress (1): 35 kB
+Progress (1): 37 kB
+Progress (1): 41 kB
+Progress (1): 46 kB
+Progress (1): 51 kB
+Progress (1): 53 kB
+Progress (1): 56 kB
+Progress (1): 58 kB
+Progress (1): 59 kB
+Progress (1): 62 kB
+Progress (1): 63 kB
+Progress (1): 65 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/41/commons-parent-41.pom (65 kB at 569 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.8/httpclient-4.5.8.pom
+Progress (1): 859 B
+Progress (1): 2.8 kB
+Progress (1): 5.1 kB
+Progress (1): 6.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.8/httpclient-4.5.8.pom (6.6 kB at 57 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-client/4.5.8/httpcomponents-client-4.5.8.pom
+Progress (1): 841 B
+Progress (1): 2.3 kB
+Progress (1): 5.1 kB
+Progress (1): 8.6 kB
+Progress (1): 11 kB 
+Progress (1): 15 kB
+Progress (1): 16 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-client/4.5.8/httpcomponents-client-4.5.8.pom (16 kB at 124 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.11/httpcore-4.4.11.pom
+Progress (1): 894 B
+Progress (1): 2.6 kB
+Progress (1): 3.2 kB
+Progress (1): 5.2 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.11/httpcore-4.4.11.pom (5.2 kB at 39 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.4.11/httpcomponents-core-4.4.11.pom
+Progress (1): 844 B
+Progress (1): 2.3 kB
+Progress (1): 4.4 kB
+Progress (1): 7.1 kB
+Progress (1): 11 kB 
+Progress (1): 13 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-core/4.4.11/httpcomponents-core-4.4.11.pom (13 kB at 110 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/1.9.2/doxia-site-renderer-1.9.2.pom
+Progress (1): 781 B
+Progress (1): 3.5 kB
+Progress (1): 7.3 kB
+Progress (1): 7.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/1.9.2/doxia-site-renderer-1.9.2.pom (7.5 kB at 60 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sitetools/1.9.2/doxia-sitetools-1.9.2.pom
+Progress (1): 748 B
+Progress (1): 2.2 kB
+Progress (1): 6.1 kB
+Progress (1): 9.2 kB
+Progress (1): 12 kB 
+Progress (1): 15 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sitetools/1.9.2/doxia-sitetools-1.9.2.pom (15 kB at 116 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-decoration-model/1.9.2/doxia-decoration-model-1.9.2.pom
+Progress (1): 809 B
+Progress (1): 2.4 kB
+Progress (1): 3.3 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-decoration-model/1.9.2/doxia-decoration-model-1.9.2.pom (3.3 kB at 7.5 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-skin-model/1.9.2/doxia-skin-model-1.9.2.pom
+Progress (1): 809 B
+Progress (1): 2.3 kB
+Progress (1): 2.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-skin-model/1.9.2/doxia-skin-model-1.9.2.pom (2.9 kB at 24 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml/1.9.1/doxia-module-xhtml-1.9.1.pom
+Progress (1): 821 B
+Progress (1): 1.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml/1.9.1/doxia-module-xhtml-1.9.1.pom (1.9 kB at 4.5 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-modules/1.9.1/doxia-modules-1.9.1.pom
+Progress (1): 816 B
+Progress (1): 2.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-modules/1.9.1/doxia-modules-1.9.1.pom (2.7 kB at 5.7 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml5/1.9.1/doxia-module-xhtml5-1.9.1.pom
+Progress (1): 820 B
+Progress (1): 1.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml5/1.9.1/doxia-module-xhtml5-1.9.1.pom (1.9 kB at 14 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-analyzer/1.11.3/maven-dependency-analyzer-1.11.3.pom
+Progress (1): 799 B
+Progress (1): 2.2 kB
+Progress (1): 5.1 kB
+Progress (1): 6.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-analyzer/1.11.3/maven-dependency-analyzer-1.11.3.pom (6.8 kB at 15 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/2.0.5/maven-model-2.0.5.pom
+Progress (1): 2.3 kB
+Progress (1): 2.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-model/2.0.5/maven-model-2.0.5.pom (2.7 kB at 20 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/2.0.5/maven-2.0.5.pom
+Progress (1): 956 B
+Progress (1): 3.2 kB
+Progress (1): 5.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven/2.0.5/maven-2.0.5.pom (5.7 kB at 41 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/1.1/plexus-utils-1.1.pom
+Progress (1): 767 B
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/1.1/plexus-utils-1.1.pom (767 B at 6.9 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/2.0.5/maven-artifact-2.0.5.pom
+Progress (1): 727 B
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/2.0.5/maven-artifact-2.0.5.pom (727 B at 6.1 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-collections4/4.2/commons-collections4-4.2.pom
+Progress (1): 830 B
+Progress (1): 2.5 kB
+Progress (1): 4.1 kB
+Progress (1): 7.4 kB
+Progress (1): 11 kB 
+Progress (1): 13 kB
+Progress (1): 15 kB
+Progress (1): 18 kB
+Progress (1): 21 kB
+Progress (1): 23 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-collections4/4.2/commons-collections4-4.2.pom (23 kB at 190 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.1.1/maven-plugin-api-3.1.1.jar
+Progress (1): 16/45 kB
+Progress (1): 33/45 kB
+Progress (1): 45 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/maven-plugin-api/3.1.1/maven-plugin-api-3.1.1.jar (45 kB at 96 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.5.1/plexus-classworlds-2.5.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-impl/3.0.0/maven-reporting-impl-3.0.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-decoration-model/1.7.4/doxia-decoration-model-1.7.4.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.9.1/doxia-sink-api-1.9.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.9.1/doxia-logging-api-1.9.1.jar
+Progress (1): 4.0/12 kB
+Progress (1): 12 kB    
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-sink-api/1.9.1/doxia-sink-api-1.9.1.jar (12 kB at 104 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/1.9.1/doxia-core-1.9.1.jar
+Progress (1): 7.7/217 kB
+Progress (1): 16/217 kB 
+Progress (1): 32/217 kB
+Progress (1): 49/217 kB
+Progress (2): 49/217 kB | 0.9/18 kB
+Progress (2): 49/217 kB | 2.3/18 kB
+Progress (2): 49/217 kB | 3.6/18 kB
+Progress (2): 49/217 kB | 5.0/18 kB
+Progress (2): 49/217 kB | 6.4/18 kB
+Progress (2): 49/217 kB | 7.7/18 kB
+Progress (2): 49/217 kB | 8.2/18 kB
+Progress (2): 49/217 kB | 9.6/18 kB
+Progress (2): 49/217 kB | 11/18 kB 
+Progress (2): 49/217 kB | 12/18 kB
+Progress (2): 49/217 kB | 14/18 kB
+Progress (2): 49/217 kB | 15/18 kB
+Progress (2): 49/217 kB | 16/18 kB
+Progress (2): 49/217 kB | 18/18 kB
+Progress (2): 49/217 kB | 18 kB   
+                               
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-impl/3.0.0/maven-reporting-impl-3.0.0.jar (18 kB at 69 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.7.1/plexus-container-default-1.7.1.jar
+Progress (2): 49/217 kB | 0.9/50 kB
+Progress (2): 49/217 kB | 2.3/50 kB
+Progress (2): 49/217 kB | 3.6/50 kB
+Progress (2): 49/217 kB | 5.0/50 kB
+Progress (2): 49/217 kB | 6.4/50 kB
+Progress (2): 49/217 kB | 7.7/50 kB
+Progress (2): 49/217 kB | 9.1/50 kB
+Progress (2): 49/217 kB | 10/50 kB 
+Progress (2): 49/217 kB | 12/50 kB
+Progress (2): 49/217 kB | 13/50 kB
+Progress (2): 49/217 kB | 15/50 kB
+Progress (2): 49/217 kB | 16/50 kB
+Progress (2): 49/217 kB | 17/50 kB
+Progress (2): 49/217 kB | 19/50 kB
+Progress (2): 49/217 kB | 20/50 kB
+Progress (2): 49/217 kB | 21/50 kB
+Progress (2): 49/217 kB | 23/50 kB
+Progress (2): 49/217 kB | 24/50 kB
+Progress (2): 49/217 kB | 26/50 kB
+Progress (2): 65/217 kB | 26/50 kB
+Progress (2): 65/217 kB | 27/50 kB
+Progress (2): 65/217 kB | 28/50 kB
+Progress (2): 65/217 kB | 30/50 kB
+Progress (2): 65/217 kB | 31/50 kB
+Progress (2): 65/217 kB | 32/50 kB
+Progress (2): 65/217 kB | 34/50 kB
+Progress (2): 65/217 kB | 35/50 kB
+Progress (2): 81/217 kB | 35/50 kB
+Progress (2): 81/217 kB | 36/50 kB
+Progress (2): 81/217 kB | 38/50 kB
+Progress (2): 81/217 kB | 39/50 kB
+Progress (2): 81/217 kB | 41/50 kB
+Progress (2): 81/217 kB | 42/50 kB
+Progress (2): 81/217 kB | 43/50 kB
+Progress (2): 81/217 kB | 45/50 kB
+Progress (2): 81/217 kB | 46/50 kB
+Progress (2): 81/217 kB | 47/50 kB
+Progress (2): 81/217 kB | 49/50 kB
+Progress (2): 81/217 kB | 50 kB   
+Progress (2): 98/217 kB | 50 kB
+Progress (2): 114/217 kB | 50 kB
+                                
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-classworlds/2.5.1/plexus-classworlds-2.5.1.jar (50 kB at 164 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.8/httpclient-4.5.8.jar
+Progress (1): 131/217 kB
+Progress (1): 147/217 kB
+Progress (1): 163/217 kB
+Progress (1): 180/217 kB
+Progress (2): 180/217 kB | 0.9/61 kB
+Progress (2): 180/217 kB | 2.3/61 kB
+Progress (2): 180/217 kB | 3.6/61 kB
+Progress (2): 180/217 kB | 5.0/61 kB
+Progress (2): 180/217 kB | 6.4/61 kB
+Progress (2): 180/217 kB | 7.7/61 kB
+Progress (2): 180/217 kB | 8.2/61 kB
+Progress (2): 180/217 kB | 9.6/61 kB
+Progress (2): 180/217 kB | 11/61 kB 
+Progress (2): 180/217 kB | 12/61 kB
+Progress (2): 180/217 kB | 14/61 kB
+Progress (2): 180/217 kB | 15/61 kB
+Progress (2): 180/217 kB | 16/61 kB
+Progress (2): 180/217 kB | 18/61 kB
+Progress (2): 180/217 kB | 19/61 kB
+Progress (2): 180/217 kB | 21/61 kB
+Progress (2): 180/217 kB | 22/61 kB
+Progress (2): 180/217 kB | 23/61 kB
+Progress (2): 180/217 kB | 25/61 kB
+Progress (3): 180/217 kB | 25/61 kB | 1.4/12 kB
+Progress (3): 180/217 kB | 26/61 kB | 1.4/12 kB
+Progress (3): 180/217 kB | 27/61 kB | 1.4/12 kB
+Progress (3): 180/217 kB | 29/61 kB | 1.4/12 kB
+Progress (3): 180/217 kB | 30/61 kB | 1.4/12 kB
+Progress (3): 180/217 kB | 31/61 kB | 1.4/12 kB
+Progress (3): 180/217 kB | 31/61 kB | 2.7/12 kB
+Progress (3): 180/217 kB | 33/61 kB | 2.7/12 kB
+Progress (3): 180/217 kB | 33/61 kB | 4.1/12 kB
+Progress (3): 180/217 kB | 34/61 kB | 4.1/12 kB
+Progress (3): 180/217 kB | 34/61 kB | 5.5/12 kB
+Progress (3): 180/217 kB | 36/61 kB | 5.5/12 kB
+Progress (3): 180/217 kB | 36/61 kB | 6.8/12 kB
+Progress (3): 180/217 kB | 37/61 kB | 6.8/12 kB
+Progress (3): 180/217 kB | 37/61 kB | 8.2/12 kB
+Progress (3): 180/217 kB | 38/61 kB | 8.2/12 kB
+Progress (3): 180/217 kB | 38/61 kB | 9.6/12 kB
+Progress (3): 180/217 kB | 40/61 kB | 9.6/12 kB
+Progress (3): 180/217 kB | 40/61 kB | 11/12 kB 
+Progress (3): 180/217 kB | 41/61 kB | 11/12 kB
+Progress (3): 180/217 kB | 41/61 kB | 12 kB   
+Progress (3): 180/217 kB | 42/61 kB | 12 kB
+Progress (3): 180/217 kB | 44/61 kB | 12 kB
+Progress (3): 180/217 kB | 45/61 kB | 12 kB
+Progress (3): 180/217 kB | 46/61 kB | 12 kB
+Progress (3): 180/217 kB | 48/61 kB | 12 kB
+Progress (3): 180/217 kB | 49/61 kB | 12 kB
+Progress (3): 180/217 kB | 51/61 kB | 12 kB
+Progress (3): 180/217 kB | 52/61 kB | 12 kB
+Progress (3): 180/217 kB | 53/61 kB | 12 kB
+Progress (3): 180/217 kB | 55/61 kB | 12 kB
+Progress (3): 180/217 kB | 57/61 kB | 12 kB
+Progress (3): 180/217 kB | 61 kB | 12 kB   
+                                        
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-logging-api/1.9.1/doxia-logging-api-1.9.1.jar (12 kB at 35 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.11/httpcore-4.4.11.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-decoration-model/1.7.4/doxia-decoration-model-1.7.4.jar (61 kB at 184 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/1.9.2/doxia-site-renderer-1.9.2.jar
+Progress (1): 196/217 kB
+Progress (1): 212/217 kB
+Progress (2): 212/217 kB | 0.9/231 kB
+Progress (2): 212/217 kB | 2.3/231 kB
+Progress (2): 217 kB | 2.3/231 kB    
+Progress (2): 217 kB | 3.6/231 kB
+Progress (2): 217 kB | 5.0/231 kB
+Progress (2): 217 kB | 6.4/231 kB
+Progress (2): 217 kB | 7.7/231 kB
+Progress (2): 217 kB | 9.1/231 kB
+Progress (2): 217 kB | 10/231 kB 
+Progress (2): 217 kB | 12/231 kB
+Progress (2): 217 kB | 13/231 kB
+Progress (2): 217 kB | 15/231 kB
+Progress (2): 217 kB | 16/231 kB
+Progress (2): 217 kB | 17/231 kB
+Progress (2): 217 kB | 19/231 kB
+Progress (2): 217 kB | 20/231 kB
+Progress (2): 217 kB | 20/231 kB
+Progress (2): 217 kB | 22/231 kB
+Progress (2): 217 kB | 23/231 kB
+                                
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-core/1.9.1/doxia-core-1.9.1.jar (217 kB at 571 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-skin-model/1.9.2/doxia-skin-model-1.9.2.jar
+Progress (1): 25/231 kB
+Progress (1): 26/231 kB
+Progress (1): 27/231 kB
+Progress (1): 29/231 kB
+Progress (1): 30/231 kB
+Progress (1): 31/231 kB
+Progress (1): 33/231 kB
+Progress (1): 34/231 kB
+Progress (1): 38/231 kB
+Progress (1): 43/231 kB
+Progress (1): 47/231 kB
+Progress (1): 51/231 kB
+Progress (1): 55/231 kB
+Progress (1): 59/231 kB
+Progress (1): 64/231 kB
+Progress (1): 68/231 kB
+Progress (1): 72/231 kB
+Progress (2): 72/231 kB | 0.9/772 kB
+Progress (2): 72/231 kB | 2.3/772 kB
+Progress (2): 72/231 kB | 3.6/772 kB
+Progress (2): 72/231 kB | 5.0/772 kB
+Progress (2): 76/231 kB | 5.0/772 kB
+Progress (2): 81/231 kB | 5.0/772 kB
+Progress (2): 81/231 kB | 9.2/772 kB
+Progress (2): 81/231 kB | 13/772 kB 
+Progress (2): 81/231 kB | 18/772 kB
+Progress (2): 81/231 kB | 20/772 kB
+Progress (2): 81/231 kB | 25/772 kB
+Progress (2): 81/231 kB | 29/772 kB
+Progress (2): 81/231 kB | 33/772 kB
+Progress (2): 81/231 kB | 37/772 kB
+Progress (2): 81/231 kB | 42/772 kB
+Progress (2): 81/231 kB | 46/772 kB
+Progress (2): 81/231 kB | 50/772 kB
+Progress (2): 81/231 kB | 54/772 kB
+Progress (2): 81/231 kB | 58/772 kB
+Progress (2): 85/231 kB | 58/772 kB
+Progress (2): 85/231 kB | 63/772 kB
+Progress (2): 89/231 kB | 63/772 kB
+Progress (2): 93/231 kB | 63/772 kB
+Progress (2): 98/231 kB | 63/772 kB
+Progress (2): 102/231 kB | 63/772 kB
+Progress (2): 106/231 kB | 63/772 kB
+Progress (2): 110/231 kB | 63/772 kB
+Progress (2): 114/231 kB | 63/772 kB
+Progress (2): 119/231 kB | 63/772 kB
+Progress (2): 123/231 kB | 63/772 kB
+Progress (2): 127/231 kB | 63/772 kB
+Progress (2): 131/231 kB | 63/772 kB
+Progress (2): 136/231 kB | 63/772 kB
+Progress (2): 140/231 kB | 63/772 kB
+Progress (2): 144/231 kB | 63/772 kB
+Progress (2): 148/231 kB | 63/772 kB
+Progress (2): 151/231 kB | 63/772 kB
+Progress (3): 151/231 kB | 63/772 kB | 3.8/327 kB
+Progress (3): 151/231 kB | 63/772 kB | 8.0/327 kB
+Progress (3): 151/231 kB | 63/772 kB | 8.2/327 kB
+Progress (3): 151/231 kB | 63/772 kB | 12/327 kB 
+Progress (3): 151/231 kB | 63/772 kB | 17/327 kB
+Progress (3): 156/231 kB | 63/772 kB | 17/327 kB
+Progress (3): 160/231 kB | 63/772 kB | 17/327 kB
+Progress (3): 160/231 kB | 63/772 kB | 21/327 kB
+Progress (3): 164/231 kB | 63/772 kB | 21/327 kB
+Progress (3): 164/231 kB | 63/772 kB | 25/327 kB
+Progress (3): 168/231 kB | 63/772 kB | 25/327 kB
+Progress (3): 173/231 kB | 63/772 kB | 25/327 kB
+Progress (3): 177/231 kB | 63/772 kB | 25/327 kB
+Progress (3): 181/231 kB | 63/772 kB | 25/327 kB
+Progress (3): 181/231 kB | 63/772 kB | 29/327 kB
+Progress (3): 181/231 kB | 63/772 kB | 34/327 kB
+Progress (3): 181/231 kB | 63/772 kB | 38/327 kB
+Progress (3): 183/231 kB | 63/772 kB | 38/327 kB
+Progress (3): 188/231 kB | 63/772 kB | 38/327 kB
+Progress (3): 188/231 kB | 63/772 kB | 42/327 kB
+Progress (3): 192/231 kB | 63/772 kB | 42/327 kB
+Progress (3): 192/231 kB | 63/772 kB | 46/327 kB
+Progress (3): 192/231 kB | 63/772 kB | 50/327 kB
+Progress (3): 192/231 kB | 63/772 kB | 55/327 kB
+Progress (3): 192/231 kB | 63/772 kB | 59/327 kB
+Progress (3): 192/231 kB | 63/772 kB | 63/327 kB
+Progress (3): 192/231 kB | 67/772 kB | 63/327 kB
+Progress (3): 196/231 kB | 67/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 67/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 71/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 75/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 80/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 84/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 88/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 92/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 97/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 101/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 105/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 109/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 113/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 118/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 122/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 126/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 130/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 135/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 139/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 143/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 147/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 151/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 156/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 160/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 164/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 168/772 kB | 63/327 kB
+Progress (3): 200/231 kB | 173/772 kB | 63/327 kB
+Progress (3): 217/231 kB | 173/772 kB | 63/327 kB
+Progress (3): 217/231 kB | 189/772 kB | 63/327 kB
+Progress (3): 231 kB | 189/772 kB | 63/327 kB    
+                                             
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-container-default/1.7.1/plexus-container-default-1.7.1.jar (231 kB at 419 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml/1.9.1/doxia-module-xhtml-1.9.1.jar
+Progress (2): 189/772 kB | 67/327 kB
+Progress (2): 189/772 kB | 72/327 kB
+Progress (2): 189/772 kB | 76/327 kB
+Progress (2): 189/772 kB | 80/327 kB
+Progress (2): 189/772 kB | 84/327 kB
+Progress (2): 189/772 kB | 89/327 kB
+Progress (2): 189/772 kB | 93/327 kB
+Progress (2): 189/772 kB | 97/327 kB
+Progress (2): 189/772 kB | 101/327 kB
+Progress (2): 189/772 kB | 105/327 kB
+Progress (2): 189/772 kB | 110/327 kB
+Progress (2): 189/772 kB | 114/327 kB
+Progress (2): 189/772 kB | 118/327 kB
+Progress (2): 189/772 kB | 122/327 kB
+Progress (2): 189/772 kB | 127/327 kB
+Progress (2): 189/772 kB | 131/327 kB
+Progress (2): 189/772 kB | 135/327 kB
+Progress (2): 189/772 kB | 139/327 kB
+Progress (2): 189/772 kB | 143/327 kB
+Progress (2): 189/772 kB | 148/327 kB
+Progress (2): 189/772 kB | 152/327 kB
+Progress (2): 189/772 kB | 156/327 kB
+Progress (2): 189/772 kB | 173/327 kB
+Progress (2): 189/772 kB | 189/327 kB
+Progress (2): 205/772 kB | 189/327 kB
+Progress (2): 222/772 kB | 189/327 kB
+Progress (2): 238/772 kB | 189/327 kB
+Progress (2): 255/772 kB | 189/327 kB
+Progress (2): 271/772 kB | 189/327 kB
+Progress (2): 283/772 kB | 189/327 kB
+Progress (2): 299/772 kB | 189/327 kB
+Progress (2): 315/772 kB | 189/327 kB
+Progress (2): 332/772 kB | 189/327 kB
+Progress (2): 348/772 kB | 189/327 kB
+Progress (2): 364/772 kB | 189/327 kB
+Progress (2): 381/772 kB | 189/327 kB
+Progress (2): 397/772 kB | 189/327 kB
+Progress (2): 414/772 kB | 189/327 kB
+Progress (2): 430/772 kB | 189/327 kB
+Progress (2): 446/772 kB | 189/327 kB
+Progress (2): 446/772 kB | 205/327 kB
+Progress (2): 446/772 kB | 222/327 kB
+Progress (2): 446/772 kB | 238/327 kB
+Progress (2): 446/772 kB | 254/327 kB
+Progress (2): 446/772 kB | 270/327 kB
+Progress (2): 446/772 kB | 287/327 kB
+Progress (2): 446/772 kB | 303/327 kB
+Progress (2): 446/772 kB | 319/327 kB
+Progress (2): 463/772 kB | 319/327 kB
+Progress (2): 463/772 kB | 327 kB    
+                                 
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcore/4.4.11/httpcore-4.4.11.jar (327 kB at 486 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml5/1.9.1/doxia-module-xhtml5-1.9.1.jar
+Progress (1): 479/772 kB
+Progress (1): 496/772 kB
+Progress (1): 512/772 kB
+Progress (1): 528/772 kB
+Progress (1): 545/772 kB
+Progress (1): 561/772 kB
+Progress (1): 577/772 kB
+Progress (1): 594/772 kB
+Progress (1): 610/772 kB
+Progress (1): 627/772 kB
+Progress (1): 643/772 kB
+Progress (1): 659/772 kB
+Progress (1): 676/772 kB
+Progress (1): 692/772 kB
+Progress (1): 709/772 kB
+Progress (1): 725/772 kB
+Progress (1): 741/772 kB
+Progress (1): 758/772 kB
+Progress (1): 772 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpclient/4.5.8/httpclient-4.5.8.jar (772 kB at 1.1 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-analyzer/1.11.3/maven-dependency-analyzer-1.11.3.jar
+Progress (1): 0.9/65 kB
+Progress (1): 2.3/65 kB
+Progress (1): 3.6/65 kB
+Progress (1): 4.0/65 kB
+Progress (1): 5.4/65 kB
+Progress (1): 6.7/65 kB
+Progress (1): 8.1/65 kB
+Progress (1): 9.5/65 kB
+Progress (1): 11/65 kB 
+Progress (1): 12/65 kB
+Progress (1): 14/65 kB
+Progress (1): 15/65 kB
+Progress (1): 16/65 kB
+Progress (1): 18/65 kB
+Progress (1): 19/65 kB
+Progress (1): 20/65 kB
+Progress (1): 22/65 kB
+Progress (1): 23/65 kB
+Progress (1): 25/65 kB
+Progress (1): 26/65 kB
+Progress (1): 27/65 kB
+Progress (1): 29/65 kB
+Progress (1): 30/65 kB
+Progress (1): 31/65 kB
+Progress (1): 33/65 kB
+Progress (1): 34/65 kB
+Progress (1): 35/65 kB
+Progress (1): 37/65 kB
+Progress (1): 38/65 kB
+Progress (1): 40/65 kB
+Progress (1): 41/65 kB
+Progress (1): 45/65 kB
+Progress (1): 49/65 kB
+Progress (1): 54/65 kB
+Progress (1): 58/65 kB
+Progress (1): 62/65 kB
+Progress (2): 62/65 kB | 7.7/16 kB
+Progress (2): 62/65 kB | 16/16 kB 
+Progress (2): 62/65 kB | 16 kB   
+                              
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-skin-model/1.9.2/doxia-skin-model-1.9.2.jar (16 kB at 20 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-collections4/4.2/commons-collections4-4.2.jar
+Progress (2): 62/65 kB | 7.7/18 kB
+Progress (2): 62/65 kB | 16/18 kB 
+Progress (2): 62/65 kB | 18 kB   
+                              
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml5/1.9.1/doxia-module-xhtml5-1.9.1.jar (18 kB at 22 kB/s)
+Progress (1): 65 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-renderer/1.9.2/doxia-site-renderer-1.9.2.jar (65 kB at 78 kB/s)
+Progress (1): 8.2/753 kB
+Progress (1): 25/753 kB 
+Progress (1): 41/753 kB
+Progress (1): 57/753 kB
+Progress (1): 74/753 kB
+Progress (1): 90/753 kB
+Progress (1): 106/753 kB
+Progress (1): 123/753 kB
+Progress (1): 139/753 kB
+Progress (1): 156/753 kB
+Progress (1): 172/753 kB
+Progress (1): 188/753 kB
+Progress (1): 205/753 kB
+Progress (1): 221/753 kB
+Progress (1): 238/753 kB
+Progress (1): 254/753 kB
+Progress (1): 270/753 kB
+Progress (1): 287/753 kB
+Progress (1): 303/753 kB
+Progress (1): 319/753 kB
+Progress (1): 336/753 kB
+Progress (1): 352/753 kB
+Progress (1): 369/753 kB
+Progress (1): 385/753 kB
+Progress (1): 393/753 kB
+Progress (1): 410/753 kB
+Progress (1): 426/753 kB
+Progress (1): 442/753 kB
+Progress (1): 459/753 kB
+Progress (1): 475/753 kB
+Progress (1): 492/753 kB
+Progress (1): 508/753 kB
+Progress (1): 524/753 kB
+Progress (1): 541/753 kB
+Progress (1): 557/753 kB
+Progress (1): 573/753 kB
+Progress (1): 590/753 kB
+Progress (1): 606/753 kB
+Progress (1): 623/753 kB
+Progress (1): 639/753 kB
+Progress (1): 655/753 kB
+Progress (1): 672/753 kB
+Progress (1): 688/753 kB
+Progress (1): 705/753 kB
+Progress (1): 721/753 kB
+Progress (1): 737/753 kB
+Progress (1): 753 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-collections4/4.2/commons-collections4-4.2.jar (753 kB at 701 kB/s)
+Progress (1): 16/36 kB
+Progress (1): 25/36 kB
+Progress (1): 36 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-analyzer/1.11.3/maven-dependency-analyzer-1.11.3.jar (36 kB at 31 kB/s)
+Progress (1): 4.0/17 kB
+Progress (1): 17 kB    
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-module-xhtml/1.9.1/doxia-module-xhtml-1.9.1.jar (17 kB at 11 kB/s)
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] com.finalYearProject:queueManagement:jar:0.0.1-SNAPSHOT
+[INFO] +- org.springframework.boot:spring-boot-starter-data-jpa:jar:2.6.4:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-aop:jar:2.6.4:compile
+[INFO] |  |  \- org.aspectj:aspectjweaver:jar:1.9.7:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:2.6.4:compile
+[INFO] |  |  +- com.zaxxer:HikariCP:jar:4.0.3:compile
+[INFO] |  |  \- org.springframework:spring-jdbc:jar:5.3.16:compile
+[INFO] |  +- jakarta.transaction:jakarta.transaction-api:jar:1.3.3:compile
+[INFO] |  +- jakarta.persistence:jakarta.persistence-api:jar:2.2.3:compile
+[INFO] |  +- org.hibernate:hibernate-core:jar:5.6.5.Final:compile
+[INFO] |  |  +- org.jboss.logging:jboss-logging:jar:3.4.3.Final:compile
+[INFO] |  |  +- net.bytebuddy:byte-buddy:jar:1.11.22:compile
+[INFO] |  |  +- antlr:antlr:jar:2.7.7:compile
+[INFO] |  |  +- org.jboss:jandex:jar:2.4.2.Final:compile
+[INFO] |  |  +- com.fasterxml:classmate:jar:1.5.1:compile
+[INFO] |  |  +- org.hibernate.common:hibernate-commons-annotations:jar:5.1.2.Final:compile
+[INFO] |  |  \- org.glassfish.jaxb:jaxb-runtime:jar:2.3.6:compile
+[INFO] |  |     +- org.glassfish.jaxb:txw2:jar:2.3.6:compile
+[INFO] |  |     \- com.sun.istack:istack-commons-runtime:jar:3.0.12:compile
+[INFO] |  +- org.springframework.data:spring-data-jpa:jar:2.6.2:compile
+[INFO] |  |  +- org.springframework.data:spring-data-commons:jar:2.6.2:compile
+[INFO] |  |  +- org.springframework:spring-orm:jar:5.3.16:compile
+[INFO] |  |  +- org.springframework:spring-context:jar:5.3.16:compile
+[INFO] |  |  +- org.springframework:spring-tx:jar:5.3.16:compile
+[INFO] |  |  +- org.springframework:spring-beans:jar:5.3.16:compile
+[INFO] |  |  \- org.slf4j:slf4j-api:jar:1.7.36:compile
+[INFO] |  \- org.springframework:spring-aspects:jar:5.3.16:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-mail:jar:2.6.4:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:2.6.4:compile
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:1.29:compile
+[INFO] |  +- org.springframework:spring-context-support:jar:5.3.16:compile
+[INFO] |  \- com.sun.mail:jakarta.mail:jar:1.6.7:compile
+[INFO] |     \- com.sun.activation:jakarta.activation:jar:1.2.2:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-security:jar:2.6.4:compile
+[INFO] |  +- org.springframework:spring-aop:jar:5.3.16:compile
+[INFO] |  +- org.springframework.security:spring-security-config:jar:5.6.2:compile
+[INFO] |  \- org.springframework.security:spring-security-web:jar:5.6.2:compile
+[INFO] |     \- org.springframework:spring-expression:jar:5.3.16:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:2.6.4:compile
+[INFO] |  +- org.thymeleaf:thymeleaf-spring5:jar:3.0.15.RELEASE:compile
+[INFO] |  |  \- org.thymeleaf:thymeleaf:jar:3.0.15.RELEASE:compile
+[INFO] |  |     +- org.attoparser:attoparser:jar:2.0.5.RELEASE:compile
+[INFO] |  |     \- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[INFO] |  \- org.thymeleaf.extras:thymeleaf-extras-java8time:jar:3.0.4.RELEASE:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:2.6.4:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-json:jar:2.6.4:compile
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.13.1:compile
+[INFO] |  |  |  +- com.fasterxml.jackson.core:jackson-annotations:jar:2.13.1:compile
+[INFO] |  |  |  \- com.fasterxml.jackson.core:jackson-core:jar:2.13.1:compile
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.13.1:compile
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.13.1:compile
+[INFO] |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.13.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.6.4:compile
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.58:compile
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:9.0.58:compile
+[INFO] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.58:compile
+[INFO] |  +- org.springframework:spring-web:jar:5.3.16:compile
+[INFO] |  \- org.springframework:spring-webmvc:jar:5.3.16:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-logging:jar:2.6.4:compile
+[INFO] |  +- ch.qos.logback:logback-classic:jar:1.2.10:compile
+[INFO] |  |  \- ch.qos.logback:logback-core:jar:1.2.10:compile
+[INFO] |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.17.1:compile
+[INFO] |  |  \- org.apache.logging.log4j:log4j-api:jar:2.17.1:compile
+[INFO] |  \- org.slf4j:jul-to-slf4j:jar:1.7.36:compile
+[INFO] +- org.springframework.boot:spring-boot-devtools:jar:2.6.4:runtime (optional) 
+[INFO] |  +- org.springframework.boot:spring-boot:jar:2.6.4:compile
+[INFO] |  \- org.springframework.boot:spring-boot-autoconfigure:jar:2.6.4:compile
+[INFO] +- com.mysql:mysql-connector-j:jar:8.0.33:compile
+[INFO] +- org.projectlombok:lombok:jar:1.18.22:compile (optional) 
+[INFO] +- org.springframework.boot:spring-boot-starter-test:jar:2.6.4:test
+[INFO] |  +- org.springframework.boot:spring-boot-test:jar:2.6.4:test
+[INFO] |  +- org.springframework.boot:spring-boot-test-autoconfigure:jar:2.6.4:test
+[INFO] |  +- com.jayway.jsonpath:json-path:jar:2.6.0:test
+[INFO] |  |  \- net.minidev:json-smart:jar:2.4.8:test
+[INFO] |  |     \- net.minidev:accessors-smart:jar:2.4.8:test
+[INFO] |  |        \- org.ow2.asm:asm:jar:9.1:test
+[INFO] |  +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile
+[INFO] |  |  \- jakarta.activation:jakarta.activation-api:jar:1.2.2:compile
+[INFO] |  +- org.assertj:assertj-core:jar:3.21.0:test
+[INFO] |  +- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter:jar:5.8.2:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.8.2:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.8.2:test
+[INFO] |  |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-params:jar:5.8.2:test
+[INFO] |  |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.8.2:test
+[INFO] |  |     \- org.junit.platform:junit-platform-engine:jar:1.8.2:test
+[INFO] |  +- org.mockito:mockito-core:jar:4.0.0:test
+[INFO] |  |  +- net.bytebuddy:byte-buddy-agent:jar:1.11.22:test
+[INFO] |  |  \- org.objenesis:objenesis:jar:3.2:test
+[INFO] |  +- org.mockito:mockito-junit-jupiter:jar:4.0.0:test
+[INFO] |  +- org.skyscreamer:jsonassert:jar:1.5.0:test
+[INFO] |  |  \- com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[INFO] |  +- org.springframework:spring-core:jar:5.3.16:compile
+[INFO] |  |  \- org.springframework:spring-jcl:jar:5.3.16:compile
+[INFO] |  +- org.springframework:spring-test:jar:5.3.16:test
+[INFO] |  \- org.xmlunit:xmlunit-core:jar:2.8.4:test
+[INFO] +- org.springframework.security:spring-security-test:jar:5.6.2:test
+[INFO] |  \- org.springframework.security:spring-security-core:jar:5.6.2:compile
+[INFO] |     \- org.springframework.security:spring-security-crypto:jar:5.6.2:compile
+[INFO] \- com.itextpdf:itextpdf:jar:5.5.13.2:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  15.819 s
+[INFO] Finished at: 2025-12-29T10:46:59+02:00
+[INFO] ------------------------------------------------------------------------

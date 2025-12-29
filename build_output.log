@@ -1,0 +1,555 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.finalYearProject:queueManagement >----------------
+[INFO] Building queueManagement 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ queueManagement ---
+[INFO] Deleting C:\Users\Kayiranga\IdeaProjects\bk-queue-optimization-management-system-main\target
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ queueManagement ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 1 resource
+[INFO] Copying 54 resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ queueManagement ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 64 source files to C:\Users\Kayiranga\IdeaProjects\bk-queue-optimization-management-system-main\target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[9,43] cannot find symbol
+  symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[8,2] cannot find symbol
+  symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[7,2] cannot find symbol
+  symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[8,2] cannot find symbol
+  symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[8,2] cannot find symbol
+  symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[9,2] cannot find symbol
+  symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[8,2] cannot find symbol
+  symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[9,2] cannot find symbol
+  symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BankManagerRepository.java:[8,48] cannot find symbol
+  symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BankManagerRepository.java:[7,2] cannot find symbol
+  symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[5,2] cannot find symbol
+  symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[6,2] cannot find symbol
+  symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[25,13] cannot find symbol
+  symbol:   class Map
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/FeedbackRepository.java:[8,45] cannot find symbol
+  symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/FeedbackRepository.java:[7,2] cannot find symbol
+  symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Feedbacks.java:[4,2] cannot find symbol
+  symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Feedbacks.java:[5,2] cannot find symbol
+  symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/FeedbackService.java:[14,2] cannot find symbol
+  symbol: class Service
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BranchServiceOfferedRepo.java:[11,51] cannot find symbol
+  symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BranchServiceOfferedRepo.java:[10,2] cannot find symbol
+  symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BranchRepo.java:[7,37] cannot find symbol
+  symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BranchRepo.java:[6,2] cannot find symbol
+  symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/QueueInformationRepo.java:[9,47] cannot find symbol
+  symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/QueueInformationRepo.java:[8,2] cannot find symbol
+  symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/QueueInformation.java:[5,2] cannot find symbol
+  symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/QueueInformation.java:[6,2] cannot find symbol
+  symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/AdminRepository.java:[6,42] cannot find symbol
+  symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/AdminRepository.java:[5,2] cannot find symbol
+  symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/AdminLogin.java:[4,2] cannot find symbol
+  symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/AdminLogin.java:[5,2] cannot find symbol
+  symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/TicketRepo.java:[10,37] cannot find symbol
+  symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/TicketRepo.java:[9,2] cannot find symbol
+  symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/TicketSystem.java:[3,2] cannot find symbol
+  symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/TicketSystem.java:[4,2] cannot find symbol
+  symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/RatingsRepo.java:[8,38] cannot find symbol
+  symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/RatingsRepo.java:[7,2] cannot find symbol
+  symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Ratings.java:[4,2] cannot find symbol
+  symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Ratings.java:[5,2] cannot find symbol
+  symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[5,2] cannot find symbol
+  symbol: class Service
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[9,13] cannot find symbol
+  symbol:   class JavaMailSender
+  location: class com.finalYearProject.queueManagement.services.EmailService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[12,13] cannot find symbol
+  symbol:   class TemplateEngine
+  location: class com.finalYearProject.queueManagement.services.EmailService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[16,2] cannot find symbol
+  symbol: class Controller
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[43,26] cannot find symbol
+  symbol:   class Logger
+  location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[46,34] cannot find symbol
+  symbol:   class Model
+  location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[51,64] cannot find symbol
+  symbol:   class Model
+  location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[74,39] cannot find symbol
+  symbol:   class Model
+  location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[87,34] cannot find symbol
+  symbol:   class Model
+  location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[113,36] cannot find symbol
+  symbol:   class Model
+  location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[143,34] cannot find symbol
+  symbol:   class Model
+  location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[149,64] cannot find symbol
+  symbol:   class HttpServletResponse
+  location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[8,42] cannot find symbol
+  symbol: class WebSecurityConfigurerAdapter
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[6,2] cannot find symbol
+  symbol: class Configuration
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[7,2] cannot find symbol
+  symbol: class Order
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[14,13] cannot find symbol
+  symbol:   class PasswordEncoder
+  location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[17,30] cannot find symbol
+  symbol:   class HttpSecurity
+  location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[43,30] cannot find symbol
+  symbol:   class AuthenticationManagerBuilder
+  location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[13,63] cannot find symbol
+  symbol:   class Param
+  location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[14,63] cannot find symbol
+  symbol:   class Param
+  location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[15,63] cannot find symbol
+  symbol:   class Param
+  location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[16,63] cannot find symbol
+  symbol:   class Param
+  location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[10,6] cannot find symbol
+  symbol:   class Query
+  location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[26,35] cannot find symbol
+  symbol:   class Param
+  location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[25,6] cannot find symbol
+  symbol:   class Query
+  location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[35,6] cannot find symbol
+  symbol:   class Query
+  location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[38,6] cannot find symbol
+  symbol:   class Query
+  location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[41,6] cannot find symbol
+  symbol:   class Query
+  location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[11,6] cannot find symbol
+  symbol:   class Id
+  location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[12,6] cannot find symbol
+  symbol:   class GeneratedValue
+  location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[12,32] cannot find symbol
+  symbol:   variable GenerationType
+  location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[17,6] cannot find symbol
+  symbol:   class ManyToOne
+  location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[18,6] cannot find symbol
+  symbol:   class JoinColumn
+  location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[21,6] cannot find symbol
+  symbol:   class ManyToOne
+  location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[22,6] cannot find symbol
+  symbol:   class JoinColumn
+  location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[11,6] cannot find symbol
+  symbol:   class Id
+  location: class com.finalYearProject.queueManagement.model.BranchServiceOffered
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[12,6] cannot find symbol
+  symbol:   class GeneratedValue
+  location: class com.finalYearProject.queueManagement.model.BranchServiceOffered
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[12,32] cannot find symbol
+  symbol:   variable GenerationType
+  location: class com.finalYearProject.queueManagement.model.BranchServiceOffered
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[21,6] cannot find symbol
+  symbol:   class ManyToMany
+  location: class com.finalYearProject.queueManagement.model.BranchServiceOffered
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[22,6] cannot find symbol
+  symbol:   class JsonBackReference
+  location: class com.finalYearProject.queueManagement.model.BranchServiceOffered
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[13,6] cannot find symbol
+  symbol:   class Id
+  location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[14,6] cannot find symbol
+  symbol:   class GeneratedValue
+  location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[14,32] cannot find symbol
+  symbol:   variable GenerationType
+  location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[18,6] cannot find symbol
+  symbol:   class Enumerated
+  location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[18,17] cannot find symbol
+  symbol:   variable EnumType
+  location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[26,6] cannot find symbol
+  symbol:   class ManyToMany
+  location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[27,6] cannot find symbol
+  symbol:   class JoinTable
+  location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[29,28] cannot find symbol
+  symbol:   class JoinColumn
+  location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[30,35] cannot find symbol
+  symbol:   class JoinColumn
+  location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[32,6] cannot find symbol
+  symbol:   class JsonBackReference
+  location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[8,6] cannot find symbol
+  symbol:   class Id
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[9,6] cannot find symbol
+  symbol:   class GeneratedValue
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[9,32] cannot find symbol
+  symbol:   variable GenerationType
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[14,6] cannot find symbol
+  symbol:   class ManyToOne
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[15,6] cannot find symbol
+  symbol:   class JoinColumn
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[18,6] cannot find symbol
+  symbol:   class Enumerated
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[18,17] cannot find symbol
+  symbol:   variable EnumType
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[21,6] cannot find symbol
+  symbol:   class ElementCollection
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[22,6] cannot find symbol
+  symbol:   class CollectionTable
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[22,70] cannot find symbol
+  symbol:   class JoinColumn
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[23,6] cannot find symbol
+  symbol:   class MapKeyJoinColumn
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[24,6] cannot find symbol
+  symbol:   class Column
+  location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.123 s
+[INFO] Finished at: 2025-12-29T10:45:54+02:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project queueManagement: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[9,43] cannot find symbol
+[ERROR]   symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[8,2] cannot find symbol
+[ERROR]   symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[7,2] cannot find symbol
+[ERROR]   symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[8,2] cannot find symbol
+[ERROR]   symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[8,2] cannot find symbol
+[ERROR]   symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[9,2] cannot find symbol
+[ERROR]   symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[8,2] cannot find symbol
+[ERROR]   symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[9,2] cannot find symbol
+[ERROR]   symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BankManagerRepository.java:[8,48] cannot find symbol
+[ERROR]   symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BankManagerRepository.java:[7,2] cannot find symbol
+[ERROR]   symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[5,2] cannot find symbol
+[ERROR]   symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[6,2] cannot find symbol
+[ERROR]   symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[25,13] cannot find symbol
+[ERROR]   symbol:   class Map
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/FeedbackRepository.java:[8,45] cannot find symbol
+[ERROR]   symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/FeedbackRepository.java:[7,2] cannot find symbol
+[ERROR]   symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Feedbacks.java:[4,2] cannot find symbol
+[ERROR]   symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Feedbacks.java:[5,2] cannot find symbol
+[ERROR]   symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/FeedbackService.java:[14,2] cannot find symbol
+[ERROR]   symbol: class Service
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BranchServiceOfferedRepo.java:[11,51] cannot find symbol
+[ERROR]   symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BranchServiceOfferedRepo.java:[10,2] cannot find symbol
+[ERROR]   symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BranchRepo.java:[7,37] cannot find symbol
+[ERROR]   symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BranchRepo.java:[6,2] cannot find symbol
+[ERROR]   symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/QueueInformationRepo.java:[9,47] cannot find symbol
+[ERROR]   symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/QueueInformationRepo.java:[8,2] cannot find symbol
+[ERROR]   symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/QueueInformation.java:[5,2] cannot find symbol
+[ERROR]   symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/QueueInformation.java:[6,2] cannot find symbol
+[ERROR]   symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/AdminRepository.java:[6,42] cannot find symbol
+[ERROR]   symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/AdminRepository.java:[5,2] cannot find symbol
+[ERROR]   symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/AdminLogin.java:[4,2] cannot find symbol
+[ERROR]   symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/AdminLogin.java:[5,2] cannot find symbol
+[ERROR]   symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/TicketRepo.java:[10,37] cannot find symbol
+[ERROR]   symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/TicketRepo.java:[9,2] cannot find symbol
+[ERROR]   symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/TicketSystem.java:[3,2] cannot find symbol
+[ERROR]   symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/TicketSystem.java:[4,2] cannot find symbol
+[ERROR]   symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/RatingsRepo.java:[8,38] cannot find symbol
+[ERROR]   symbol: class JpaRepository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/RatingsRepo.java:[7,2] cannot find symbol
+[ERROR]   symbol: class Repository
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Ratings.java:[4,2] cannot find symbol
+[ERROR]   symbol: class Data
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Ratings.java:[5,2] cannot find symbol
+[ERROR]   symbol: class Entity
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[5,2] cannot find symbol
+[ERROR]   symbol: class Service
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[9,13] cannot find symbol
+[ERROR]   symbol:   class JavaMailSender
+[ERROR]   location: class com.finalYearProject.queueManagement.services.EmailService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[12,13] cannot find symbol
+[ERROR]   symbol:   class TemplateEngine
+[ERROR]   location: class com.finalYearProject.queueManagement.services.EmailService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[16,2] cannot find symbol
+[ERROR]   symbol: class Controller
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[43,26] cannot find symbol
+[ERROR]   symbol:   class Logger
+[ERROR]   location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[46,34] cannot find symbol
+[ERROR]   symbol:   class Model
+[ERROR]   location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[51,64] cannot find symbol
+[ERROR]   symbol:   class Model
+[ERROR]   location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[74,39] cannot find symbol
+[ERROR]   symbol:   class Model
+[ERROR]   location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[87,34] cannot find symbol
+[ERROR]   symbol:   class Model
+[ERROR]   location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[113,36] cannot find symbol
+[ERROR]   symbol:   class Model
+[ERROR]   location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[143,34] cannot find symbol
+[ERROR]   symbol:   class Model
+[ERROR]   location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/controller/AdminController.java:[149,64] cannot find symbol
+[ERROR]   symbol:   class HttpServletResponse
+[ERROR]   location: class com.finalYearProject.queueManagement.controller.AdminController
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[8,42] cannot find symbol
+[ERROR]   symbol: class WebSecurityConfigurerAdapter
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[6,2] cannot find symbol
+[ERROR]   symbol: class Configuration
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[7,2] cannot find symbol
+[ERROR]   symbol: class Order
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[14,13] cannot find symbol
+[ERROR]   symbol:   class PasswordEncoder
+[ERROR]   location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[17,30] cannot find symbol
+[ERROR]   symbol:   class HttpSecurity
+[ERROR]   location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[43,30] cannot find symbol
+[ERROR]   symbol:   class AuthenticationManagerBuilder
+[ERROR]   location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[13,63] cannot find symbol
+[ERROR]   symbol:   class Param
+[ERROR]   location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[14,63] cannot find symbol
+[ERROR]   symbol:   class Param
+[ERROR]   location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[15,63] cannot find symbol
+[ERROR]   symbol:   class Param
+[ERROR]   location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[16,63] cannot find symbol
+[ERROR]   symbol:   class Param
+[ERROR]   location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[10,6] cannot find symbol
+[ERROR]   symbol:   class Query
+[ERROR]   location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[26,35] cannot find symbol
+[ERROR]   symbol:   class Param
+[ERROR]   location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[25,6] cannot find symbol
+[ERROR]   symbol:   class Query
+[ERROR]   location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[35,6] cannot find symbol
+[ERROR]   symbol:   class Query
+[ERROR]   location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[38,6] cannot find symbol
+[ERROR]   symbol:   class Query
+[ERROR]   location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/repository/BookUserInfoRepo.java:[41,6] cannot find symbol
+[ERROR]   symbol:   class Query
+[ERROR]   location: interface com.finalYearProject.queueManagement.repository.BookUserInfoRepo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[11,6] cannot find symbol
+[ERROR]   symbol:   class Id
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[12,6] cannot find symbol
+[ERROR]   symbol:   class GeneratedValue
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[12,32] cannot find symbol
+[ERROR]   symbol:   variable GenerationType
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[17,6] cannot find symbol
+[ERROR]   symbol:   class ManyToOne
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[18,6] cannot find symbol
+[ERROR]   symbol:   class JoinColumn
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[21,6] cannot find symbol
+[ERROR]   symbol:   class ManyToOne
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BookedUserInfo.java:[22,6] cannot find symbol
+[ERROR]   symbol:   class JoinColumn
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BookedUserInfo
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[11,6] cannot find symbol
+[ERROR]   symbol:   class Id
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BranchServiceOffered
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[12,6] cannot find symbol
+[ERROR]   symbol:   class GeneratedValue
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BranchServiceOffered
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[12,32] cannot find symbol
+[ERROR]   symbol:   variable GenerationType
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BranchServiceOffered
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[21,6] cannot find symbol
+[ERROR]   symbol:   class ManyToMany
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BranchServiceOffered
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BranchServiceOffered.java:[22,6] cannot find symbol
+[ERROR]   symbol:   class JsonBackReference
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BranchServiceOffered
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[13,6] cannot find symbol
+[ERROR]   symbol:   class Id
+[ERROR]   location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[14,6] cannot find symbol
+[ERROR]   symbol:   class GeneratedValue
+[ERROR]   location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[14,32] cannot find symbol
+[ERROR]   symbol:   variable GenerationType
+[ERROR]   location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[18,6] cannot find symbol
+[ERROR]   symbol:   class Enumerated
+[ERROR]   location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[18,17] cannot find symbol
+[ERROR]   symbol:   variable EnumType
+[ERROR]   location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[26,6] cannot find symbol
+[ERROR]   symbol:   class ManyToMany
+[ERROR]   location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[27,6] cannot find symbol
+[ERROR]   symbol:   class JoinTable
+[ERROR]   location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[29,28] cannot find symbol
+[ERROR]   symbol:   class JoinColumn
+[ERROR]   location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[30,35] cannot find symbol
+[ERROR]   symbol:   class JoinColumn
+[ERROR]   location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/Branch.java:[32,6] cannot find symbol
+[ERROR]   symbol:   class JsonBackReference
+[ERROR]   location: class com.finalYearProject.queueManagement.model.Branch
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[8,6] cannot find symbol
+[ERROR]   symbol:   class Id
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[9,6] cannot find symbol
+[ERROR]   symbol:   class GeneratedValue
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[9,32] cannot find symbol
+[ERROR]   symbol:   variable GenerationType
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[14,6] cannot find symbol
+[ERROR]   symbol:   class ManyToOne
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[15,6] cannot find symbol
+[ERROR]   symbol:   class JoinColumn
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[18,6] cannot find symbol
+[ERROR]   symbol:   class Enumerated
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[18,17] cannot find symbol
+[ERROR]   symbol:   variable EnumType
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[21,6] cannot find symbol
+[ERROR]   symbol:   class ElementCollection
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[22,6] cannot find symbol
+[ERROR]   symbol:   class CollectionTable
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[22,70] cannot find symbol
+[ERROR]   symbol:   class JoinColumn
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[23,6] cannot find symbol
+[ERROR]   symbol:   class MapKeyJoinColumn
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/model/BankManagerLogin.java:[24,6] cannot find symbol
+[ERROR]   symbol:   class Column
+[ERROR]   location: class com.finalYearProject.queueManagement.model.BankManagerLogin
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

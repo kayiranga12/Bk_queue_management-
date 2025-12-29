@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="~{fragments/common :: common-head('Our Services | Bank of Kigali')}"></head>
+
+<body>
+
+  <nav th:replace="~{fragments/common :: public-navbar}"></nav>
+
+  <!-- Header Section -->
+  <section class="bg-bk-blue text-white py-5 mb-5"
+    style="background: linear-gradient(135deg, var(--bk-blue-dark) 0%, var(--bk-blue) 100%);">
+    <div class="container text-center py-5">
+      <h1 class="display-4 fw-bold mb-3" data-aos="fade-up">Our Banking Services</h1>
+      <p class="lead opacity-75" data-aos="fade-up" data-aos-delay="100">
+        Comprehensive banking solutions tailored to meet your financial needs
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Savings Account -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-custom h-100 border-0 shadow-sm hover-lift">
+            <div class="icon-box bg-bk-blue text-white mb-4 rounded-3">
+              <i class="fas fa-piggy-bank"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Savings Account</h4>
+            <p class="text-muted small">
+              Secure your future with our competitive savings accounts. Earn attractive interest rates and enjoy easy
+              access to your funds.
+            </p>
+          </div>
+        </div>
+
+        <!-- Money Exchange -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-custom h-100 border-0 shadow-sm hover-lift">
+            <div class="icon-box bg-bk-gold text-dark mb-4 rounded-3">
+              <i class="fas fa-exchange-alt"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Foreign Exchange</h4>
+            <p class="text-muted small">
+              Get the best exchange rates for international currencies. Fast, reliable, and competitive rates for all
+              your forex needs.
+            </p>
+          </div>
+        </div>
+
+        <!-- Technical Support -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-custom h-100 border-0 shadow-sm hover-lift">
+            <div class="icon-box bg-dark text-white mb-4 rounded-3">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Customer Support</h4>
+            <p class="text-muted small">
+              24/7 dedicated support team ready to assist with any banking inquiries or technical issues you may
+              encounter.
+            </p>
+          </div>
+        </div>
+
+        <!-- Loans -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="card-custom h-100 border-0 shadow-sm hover-lift">
+            <div class="icon-box bg-success text-white mb-4 rounded-3">
+              <i class="fas fa-hand-holding-usd"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Personal Loans</h4>
+            <p class="text-muted small">
+              Flexible loan options with competitive interest rates. Whether for education, business, or personal
+              needs.
+            </p>
+          </div>
+        </div>
+
+        <!-- Mortgage -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+          <div class="card-custom h-100 border-0 shadow-sm hover-lift">
+            <div class="icon-box bg-info text-white mb-4 rounded-3">
+              <i class="fas fa-home"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Mortgage Services</h4>
+            <p class="text-muted small">
+              Turn your dream of homeownership into reality with our affordable mortgage plans and expert guidance.
+            </p>
+          </div>
+        </div>
+
+        <!-- Insurance -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
+          <div class="card-custom h-100 border-0 shadow-sm hover-lift">
+            <div class="icon-box bg-danger text-white mb-4 rounded-3">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Insurance Services</h4>
+            <p class="text-muted small">
+              Comprehensive insurance plans to protect you and your loved ones. Health, life, and property coverage
+              available.
+            </p>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="700">
+          <div class="card-custom h-100 border-0 shadow-sm hover-lift">
+            <div class="icon-box bg-primary text-white mb-4 rounded-3">
+              <i class="fas fa-credit-card"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Debit & Credit Cards</h4>
+            <p class="text-muted small">
+              Modern banking cards with advanced security features. Visa, Mastercard, and local payment options
+              available.
+            </p>
+          </div>
+        </div>
+
+        <!-- Mobile Banking -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="800">
+          <div class="card-custom h-100 border-0 shadow-sm hover-lift">
+            <div class="icon-box bg-secondary text-white mb-4 rounded-3">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Mobile Banking</h4>
+            <p class="text-muted small">
+              Bank on the go with our mobile app. Transfer money, pay bills, and manage your accounts anytime,
+              anywhere.
+            </p>
+          </div>
+        </div>
+
+        <!-- Business Services -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="900">
+          <div class="card-custom h-100 border-0 shadow-sm hover-lift">
+            <div class="icon-box bg-dark text-white mb-4 rounded-3">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Business Solutions</h4>
+            <p class="text-muted small">
+              Tailored financial services for businesses. From merchant accounts to business loans and payroll
+              services.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="py-5 bg-bk-gold text-dark mt-5">
+    <div class="container text-center">
+      <h2 class="display-6 fw-bold mb-3">Ready to Experience Our Services?</h2>
+      <p class="lead mb-4">Book an appointment to visit our branch and enjoy priority service</p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a th:href="@{/nearby}" class="btn btn-dark btn-lg">
+          <i class="fas fa-calendar-check me-2"></i> Book Appointment
+        </a>
+        <a th:href="@{/ratingForm}" class="btn btn-outline-dark btn-lg">
+          <i class="fas fa-star me-2"></i> Rate Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer th:replace="~{fragments/common :: footer}"></footer>
+  <div th:replace="~{fragments/common :: scripts}"></div>
+</body>
+
+</html>

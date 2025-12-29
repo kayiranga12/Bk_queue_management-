@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="~{fragments/common :: common-head('About Us | Bank of Kigali')}"></head>
+
+<body>
+
+  <nav th:replace="~{fragments/common :: public-navbar}"></nav>
+
+  <!-- Header -->
+  <section class="bg-bk-blue text-white py-5"
+    style="background: linear-gradient(135deg, var(--bk-blue-dark) 0%, var(--bk-blue) 100%);">
+    <div class="container text-center py-5">
+      <h1 class="display-3 fw-bold mb-4" data-aos="fade-up">About Our Smart Queue</h1>
+      <p class="lead opacity-75" data-aos="fade-up" data-aos-delay="100">
+        Revolutionizing your banking experience with cutting-edge technology
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="py-5">
+    <div class="container">
+      <!-- Introduction -->
+      <div class="row mb-5">
+        <div class="col-lg-8 mx-auto text-center">
+          <h2 class="display-6 fw-bold text-bk-blue mb-4">Transforming Banking Experience</h2>
+          <p class="lead text-muted">
+            Welcome to Bank of Kigali's Queue Management System. We've reimagined how customers interact with our
+            branches,
+            eliminating long waits and providing seamless service delivery through smart booking and real-time updates.
+          </p>
+        </div>
+      </div>
+
+      <!-- Mission Cards -->
+      <div class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-custom h-100 text-center border-0 shadow-sm">
+            <div class="icon-box mx-auto text-white bg-bk-gold mb-4 rounded-circle" style="width: 70px; height: 70px;">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Our Mission</h4>
+            <p class="text-muted small">
+              To reduce wait times and improve customer satisfaction through innovative technology solutions.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-custom h-100 text-center border-0 shadow-sm">
+            <div class="icon-box mx-auto text-white bg-bk-blue mb-4 rounded-circle" style="width: 70px; height: 70px;">
+              <i class="fas fa-users"></i>
+            </div>
+            <h4 class="fw-bold mb-3">For Customers</h4>
+            <p class="text-muted small">
+              Book your spot in line from anywhere. Receive email confirmations and real-time updates.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-custom h-100 text-center border-0 shadow-sm">
+            <div class="icon-box mx-auto text-white bg-success mb-4 rounded-circle" style="width: 70px; height: 70px;">
+              <i class="fas fa-user-tie"></i>
+            </div>
+            <h4 class="fw-bold mb-3">For Managers</h4>
+            <p class="text-muted small">
+              Efficiently manage customer flow and service availability with real-time insights.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+          <div class="card-custom h-100 text-center border-0 shadow-sm">
+            <div class="icon-box mx-auto text-white bg-info mb-4 rounded-circle" style="width: 70px; height: 70px;">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h4 class="fw-bold mb-3">Real-time Data</h4>
+            <p class="text-muted small">
+              Access live service status and make informed decisions about your banking needs.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Section -->
+      <div class="row" data-aos="fade-up">
+        <div class="col-lg-8 mx-auto">
+          <div class="bg-bk-blue text-white p-5 rounded-custom shadow-lg">
+            <h3 class="display-6 fw-bold mb-4 text-center">Get in Touch</h3>
+            <p class="text-center mb-5 opacity-75">
+              For any inquiries or support, feel free to contact us:
+            </p>
+
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="p-3 rounded bg-white bg-opacity-10 d-flex align-items-center">
+                  <div class="me-3"><i class="fas fa-phone fa-2x"></i></div>
+                  <div>
+                    <div class="small opacity-75">Phone</div>
+                    <a href="tel:0784502099" class="text-white text-decoration-none fw-bold">0784502099</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="p-3 rounded bg-white bg-opacity-10 d-flex align-items-center">
+                  <div class="me-3"><i class="fas fa-envelope fa-2x"></i></div>
+                  <div>
+                    <div class="small opacity-75">Email</div>
+                    <a href="mailto:kayiranga420@gmail.com"
+                      class="text-white text-decoration-none fw-bold">kayiranga420@gmail.com</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer th:replace="~{fragments/common :: footer}"></footer>
+  <div th:replace="~{fragments/common :: scripts}"></div>
+</body>
+
+</html>

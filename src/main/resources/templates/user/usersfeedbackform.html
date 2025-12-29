@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="~{fragments/common :: common-head('Give Feedback | Bank of Kigali')}"></head>
+
+<body>
+
+    <nav th:replace="~{fragments/common :: public-navbar}"></nav>
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card-custom">
+                    <div class="text-center mb-5">
+                        <h3 class="fw-bold text-bk-blue">We Value Your Feedback</h3>
+                        <p class="text-muted">Help us improve your banking experience</p>
+                    </div>
+
+                    <form th:action="@{/feedback/submit}" method="post">
+
+                        <div class="mb-3">
+                            <label for="add_details" class="form-label fw-bold">Feedback Title / Summary</label>
+                            <input type="text" id="add_details" name="addDetails"
+                                class="form-control form-control-custom" placeholder="Brief summary" required>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="about" class="form-label fw-bold">Regarding</label>
+                                <select id="about" name="about" class="form-select form-control-custom" required>
+                                    <option value="" disabled selected>Select Topic...</option>
+                                    <option th:each="about : ${feedbackAbout}" th:value="${about}" th:text="${about}">
+                                    </option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label for="kgl_Branches" class="form-label fw-bold">Branch</label>
+                                <select id="kgl_Branches" name="branchId" class="form-select form-control-custom"
+                                    required>
+                                    <option value="" disabled selected>Select Branch...</option>
+                                    <option th:each="branch : ${branches}" th:value="${branch.id}"
+                                        th:text="${branch.bkBranchName}"></option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="branch_Offered_Services" class="form-label fw-bold">Service (Optional)</label>
+                            <select id="branch_Offered_Services" name="serviceId"
+                                class="form-select form-control-custom" required>
+                                <option value="" disabled selected>Select Service...</option>
+                                <option th:each="service : ${services}" th:value="${service.id}"
+                                    th:text="${service.name}"></option>
+                            </select>
+                        </div>
+
+                        <div class="mb-4 form-check">
+                            <input type="checkbox" name="visibility" class="form-check-input" id="visibilityCheck">
+                            <label class="form-check-label text-muted" for="visibilityCheck">
+                                Make my feedback visible to other users
+                            </label>
+                        </div>
+
+                        <div class="d-grid mb-4">
+                            <button type="submit" class="btn btn-primary-custom btn-lg">Submit Feedback</button>
+                        </div>
+
+                        <div class="text-center position-relative">
+                            <hr>
+                            <span
+                                class="position-absolute top-50 start-50 translate-middle bg-white px-3 text-muted">OR</span>
+                        </div>
+
+                        <div class="text-center mt-4">
+                            <a th:href="@{/view_feedbacks}" class="btn btn-outline-custom">View Other Feedbacks</a>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer th:replace="~{fragments/common :: footer}"></footer>
+    <div th:replace="~{fragments/common :: scripts}"></div>
+</body>
+
+</html>

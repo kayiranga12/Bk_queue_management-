@@ -1,0 +1,23 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.finalYearProject:queueManagement >----------------
+[INFO] Building queueManagement 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ queueManagement ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 1 resource
+[INFO] Copying 54 resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ queueManagement ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 64 source files to C:\Users\Kayiranga\IdeaProjects\bk-queue-optimization-management-system-main\target\classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.358 s
+[INFO] Finished at: 2025-12-29T11:01:22+02:00
+[INFO] ------------------------------------------------------------------------

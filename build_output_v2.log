@@ -1,0 +1,131 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.finalYearProject:queueManagement >----------------
+[INFO] Building queueManagement 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ queueManagement ---
+[INFO] Deleting C:\Users\Kayiranga\IdeaProjects\bk-queue-optimization-management-system-main\target
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ queueManagement ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 1 resource
+[INFO] Copying 54 resources
+[INFO] 
+[INFO] --- compiler:3.8.1:compile (default-compile) @ queueManagement ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 64 source files to C:\Users\Kayiranga\IdeaProjects\bk-queue-optimization-management-system-main\target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/FeedbackService.java:[14,2] cannot find symbol
+  symbol: class Service
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[5,2] cannot find symbol
+  symbol: class Service
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[9,13] cannot find symbol
+  symbol:   class JavaMailSender
+  location: class com.finalYearProject.queueManagement.services.EmailService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[12,13] cannot find symbol
+  symbol:   class TemplateEngine
+  location: class com.finalYearProject.queueManagement.services.EmailService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[8,42] cannot find symbol
+  symbol: class WebSecurityConfigurerAdapter
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[6,2] cannot find symbol
+  symbol: class Configuration
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[7,2] cannot find symbol
+  symbol: class Order
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[14,13] cannot find symbol
+  symbol:   class PasswordEncoder
+  location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[17,30] cannot find symbol
+  symbol:   class HttpSecurity
+  location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[43,30] cannot find symbol
+  symbol:   class AuthenticationManagerBuilder
+  location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/FeedbackService.java:[17,6] cannot find symbol
+  symbol:   class Autowired
+  location: class com.finalYearProject.queueManagement.services.FeedbackService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/FeedbackService.java:[20,6] cannot find symbol
+  symbol:   class Autowired
+  location: class com.finalYearProject.queueManagement.services.FeedbackService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/FeedbackService.java:[23,6] cannot find symbol
+  symbol:   class Autowired
+  location: class com.finalYearProject.queueManagement.services.FeedbackService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[8,6] cannot find symbol
+  symbol:   class Autowired
+  location: class com.finalYearProject.queueManagement.services.EmailService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[11,6] cannot find symbol
+  symbol:   class Autowired
+  location: class com.finalYearProject.queueManagement.services.EmailService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[10,6] cannot find symbol
+  symbol:   class Autowired
+  location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[13,6] cannot find symbol
+  symbol:   class Autowired
+  location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[INFO] 17 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.779 s
+[INFO] Finished at: 2025-12-29T10:56:41+02:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile (default-compile) on project queueManagement: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/FeedbackService.java:[14,2] cannot find symbol
+[ERROR]   symbol: class Service
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[5,2] cannot find symbol
+[ERROR]   symbol: class Service
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[9,13] cannot find symbol
+[ERROR]   symbol:   class JavaMailSender
+[ERROR]   location: class com.finalYearProject.queueManagement.services.EmailService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[12,13] cannot find symbol
+[ERROR]   symbol:   class TemplateEngine
+[ERROR]   location: class com.finalYearProject.queueManagement.services.EmailService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[8,42] cannot find symbol
+[ERROR]   symbol: class WebSecurityConfigurerAdapter
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[6,2] cannot find symbol
+[ERROR]   symbol: class Configuration
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[7,2] cannot find symbol
+[ERROR]   symbol: class Order
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[14,13] cannot find symbol
+[ERROR]   symbol:   class PasswordEncoder
+[ERROR]   location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[17,30] cannot find symbol
+[ERROR]   symbol:   class HttpSecurity
+[ERROR]   location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[43,30] cannot find symbol
+[ERROR]   symbol:   class AuthenticationManagerBuilder
+[ERROR]   location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/FeedbackService.java:[17,6] cannot find symbol
+[ERROR]   symbol:   class Autowired
+[ERROR]   location: class com.finalYearProject.queueManagement.services.FeedbackService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/FeedbackService.java:[20,6] cannot find symbol
+[ERROR]   symbol:   class Autowired
+[ERROR]   location: class com.finalYearProject.queueManagement.services.FeedbackService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/FeedbackService.java:[23,6] cannot find symbol
+[ERROR]   symbol:   class Autowired
+[ERROR]   location: class com.finalYearProject.queueManagement.services.FeedbackService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[8,6] cannot find symbol
+[ERROR]   symbol:   class Autowired
+[ERROR]   location: class com.finalYearProject.queueManagement.services.EmailService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/services/EmailService.java:[11,6] cannot find symbol
+[ERROR]   symbol:   class Autowired
+[ERROR]   location: class com.finalYearProject.queueManagement.services.EmailService
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[10,6] cannot find symbol
+[ERROR]   symbol:   class Autowired
+[ERROR]   location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] /C:/Users/Kayiranga/IdeaProjects/bk-queue-optimization-management-system-main/src/main/java/com/finalYearProject/queueManagement/Security/AdminSecurityConfig.java:[13,6] cannot find symbol
+[ERROR]   symbol:   class Autowired
+[ERROR]   location: class com.finalYearProject.queueManagement.Security.AdminSecurityConfig
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
